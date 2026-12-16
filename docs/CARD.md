@@ -29,4 +29,4 @@ ready
 Apache-2.0 for code, `SKILL.md` and prompt files; CC BY 4.0 for texts and images. The adapted review rubric and the skill versions published before the licence change keep CC BY 4.0 (see NOTICE).
 
 ## Link
-https://github.com/scaled-thinking/open-research-loops
+https://github.com/fabian-juenemann/open-research-loops

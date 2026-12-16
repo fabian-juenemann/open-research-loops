@@ -6,7 +6,7 @@
 
 For researchers and students working with a coding agent. No coding needed.
 
-[![tests](https://github.com/scaled-thinking/open-research-loops/actions/workflows/tests.yml/badge.svg)](https://github.com/scaled-thinking/open-research-loops/actions/workflows/tests.yml)
+[![tests](https://github.com/fabian-juenemann/open-research-loops/actions/workflows/tests.yml/badge.svg)](https://github.com/fabian-juenemann/open-research-loops/actions/workflows/tests.yml)
 [![you decide: question and verdict](https://img.shields.io/badge/you_decide-question_and_verdict-b51f33)](#two-ways-to-work)
 [![your agent: any capable coding agent](https://img.shields.io/badge/your_agent-any_capable_coding_agent-2f5bea)](#two-ways-to-work)
 [![evidence: checked, negatives kept](https://img.shields.io/badge/evidence-checked%2C_negatives_kept-0e7c7b)](#measured-not-promised)
@@ -73,7 +73,7 @@ You delegate. The agent proposes a bounded plan and works within your permission
 
 ```text
 Mode: autonomous
-Clone https://github.com/scaled-thinking/open-research-loops yourself
+Clone https://github.com/fabian-juenemann/open-research-loops yourself
 if you have no copy of it yet.
 Use open-research-loops and follow AGENTS.md. Handle the technical work,
 propose a bounded research plan and work within my permissions.
@@ -92,7 +92,7 @@ decide on the method.
 
 ```text
 Mode: coached
-Clone https://github.com/scaled-thinking/open-research-loops yourself
+Clone https://github.com/fabian-juenemann/open-research-loops yourself
 if you have no copy of it yet.
 Use open-research-loops and skills/rloop-coach/SKILL.md. Coach me on research
 design and do the technical work. Explain the methods; let me decide.
@@ -127,7 +127,7 @@ You need [uv](https://docs.astral.sh/uv/) and Python 3.12+ on Windows or Linux. 
 model provider.
 
 ```console
-git clone https://github.com/scaled-thinking/open-research-loops
+git clone https://github.com/fabian-juenemann/open-research-loops
 cd open-research-loops
 uv sync --locked
 uv run rloop init my-pilot --question "Can we recover a planted nonlinear signal?"
